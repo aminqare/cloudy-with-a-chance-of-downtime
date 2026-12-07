@@ -1,6 +1,6 @@
 {
   "status": "live",
-  "fetchedAt": "2026-12-07T01:40:11.948Z",
+  "fetchedAt": "2026-12-07T10:31:28.822Z",
   "source": {
     "provider": "Open-Meteo + WeatherAPI.com",
     "url": "https://open-meteo.com/en/docs"
@@ -28,27 +28,26 @@
       "name": "Tehran",
       "lat": 35.6892,
       "lon": 51.389,
-      "temperatureC": 5.3,
-      "humidity": 88,
+      "temperatureC": 10.8,
+      "humidity": 59,
       "weatherCondition": "cloud",
-      "windKmh": 1.8,
-      "windGustKmh": 6.1,
-      "windDirection": "N",
-      "observedAt": "2026-12-07T05:00",
+      "windKmh": 6.1,
+      "windGustKmh": 16.2,
+      "windDirection": "SW",
+      "observedAt": "2026-12-07T14:00",
       "agreement": {
         "temperature": {
-          "value": 5.3,
-          "votes": 1,
+          "value": 10.8,
+          "votes": 2,
           "total": 2,
           "supporting": [
-            "Open-Meteo"
-          ],
-          "dissenting": [
+            "Open-Meteo",
             "WeatherAPI.com"
-          ]
+          ],
+          "dissenting": []
         },
         "humidity": {
-          "value": 88,
+          "value": 59,
           "votes": 1,
           "total": 2,
           "supporting": [
@@ -70,17 +69,6 @@
           ]
         },
         "wind": {
-          "value": 1.8,
-          "votes": 1,
-          "total": 2,
-          "supporting": [
-            "Open-Meteo"
-          ],
-          "dissenting": [
-            "WeatherAPI.com"
-          ]
-        },
-        "gust": {
           "value": 6.1,
           "votes": 1,
           "total": 2,
@@ -91,8 +79,19 @@
             "WeatherAPI.com"
           ]
         },
+        "gust": {
+          "value": 16.2,
+          "votes": 1,
+          "total": 2,
+          "supporting": [
+            "Open-Meteo"
+          ],
+          "dissenting": [
+            "WeatherAPI.com"
+          ]
+        },
         "direction": {
-          "value": "N",
+          "value": "SW",
           "votes": 1,
           "total": 2,
           "supporting": [
@@ -109,16 +108,96 @@
       "name": "Tabriz",
       "lat": 38.0962,
       "lon": 46.2738,
-      "temperatureC": 1,
-      "humidity": 86,
+      "temperatureC": 8,
+      "humidity": 48,
       "weatherCondition": "cloud",
-      "windKmh": 6.3,
-      "windGustKmh": 11.9,
-      "windDirection": "E",
-      "observedAt": "2026-12-07T05:00",
+      "windKmh": 5.4,
+      "windGustKmh": 14,
+      "windDirection": "W",
+      "observedAt": "2026-12-07T14:00",
       "agreement": {
         "temperature": {
-          "value": 1,
+          "value": 8,
+          "votes": 1,
+          "total": 2,
+          "supporting": [
+            "Open-Meteo"
+          ],
+          "dissenting": [
+            "WeatherAPI.com"
+          ]
+        },
+        "humidity": {
+          "value": 48,
+          "votes": 1,
+          "total": 2,
+          "supporting": [
+            "Open-Meteo"
+          ],
+          "dissenting": [
+            "WeatherAPI.com"
+          ]
+        },
+        "condition": {
+          "value": "cloud",
+          "votes": 1,
+          "total": 2,
+          "supporting": [
+            "Open-Meteo"
+          ],
+          "dissenting": [
+            "WeatherAPI.com"
+          ]
+        },
+        "wind": {
+          "value": 5.4,
+          "votes": 1,
+          "total": 2,
+          "supporting": [
+            "Open-Meteo"
+          ],
+          "dissenting": [
+            "WeatherAPI.com"
+          ]
+        },
+        "gust": {
+          "value": 14,
+          "votes": 1,
+          "total": 2,
+          "supporting": [
+            "Open-Meteo"
+          ],
+          "dissenting": [
+            "WeatherAPI.com"
+          ]
+        },
+        "direction": {
+          "value": "W",
+          "votes": 2,
+          "total": 2,
+          "supporting": [
+            "Open-Meteo",
+            "WeatherAPI.com"
+          ],
+          "dissenting": []
+        }
+      }
+    },
+    {
+      "id": "mashhad",
+      "name": "Mashhad",
+      "lat": 36.2605,
+      "lon": 59.6168,
+      "temperatureC": 6.8,
+      "humidity": 86,
+      "weatherCondition": "cloud",
+      "windKmh": 10,
+      "windGustKmh": 18.7,
+      "windDirection": "SE",
+      "observedAt": "2026-12-07T14:00",
+      "agreement": {
+        "temperature": {
+          "value": 6.8,
           "votes": 1,
           "total": 2,
           "supporting": [
@@ -150,7 +229,7 @@
           "dissenting": []
         },
         "wind": {
-          "value": 6.3,
+          "value": 10,
           "votes": 1,
           "total": 2,
           "supporting": [
@@ -161,7 +240,7 @@
           ]
         },
         "gust": {
-          "value": 11.9,
+          "value": 18.7,
           "votes": 1,
           "total": 2,
           "supporting": [
@@ -172,7 +251,7 @@
           ]
         },
         "direction": {
-          "value": "E",
+          "value": "SE",
           "votes": 2,
           "total": 2,
           "supporting": [
@@ -184,20 +263,20 @@
       }
     },
     {
-      "id": "mashhad",
-      "name": "Mashhad",
-      "lat": 36.2605,
-      "lon": 59.6168,
-      "temperatureC": 3.9,
-      "humidity": 82,
+      "id": "isfahan",
+      "name": "Isfahan",
+      "lat": 32.6546,
+      "lon": 51.668,
+      "temperatureC": 13.7,
+      "humidity": 41,
       "weatherCondition": "cloud",
-      "windKmh": 3.4,
-      "windGustKmh": 7.1,
+      "windKmh": 9.2,
+      "windGustKmh": 25.9,
       "windDirection": "W",
-      "observedAt": "2026-12-07T05:00",
+      "observedAt": "2026-12-07T14:00",
       "agreement": {
         "temperature": {
-          "value": 3.9,
+          "value": 13.7,
           "votes": 2,
           "total": 2,
           "supporting": [
@@ -207,7 +286,7 @@
           "dissenting": []
         },
         "humidity": {
-          "value": 82,
+          "value": 41,
           "votes": 1,
           "total": 2,
           "supporting": [
@@ -219,37 +298,27 @@
         },
         "condition": {
           "value": "cloud",
-          "votes": 2,
+          "votes": 1,
           "total": 2,
           "supporting": [
-            "Open-Meteo",
-            "WeatherAPI.com"
+            "Open-Meteo"
           ],
-          "dissenting": []
+          "dissenting": [
+            "WeatherAPI.com"
+          ]
         },
         "wind": {
-          "value": 3.4,
-          "votes": 1,
+          "value": 9.2,
+          "votes": 2,
           "total": 2,
           "supporting": [
-            "Open-Meteo"
-          ],
-          "dissenting": [
+            "Open-Meteo",
             "WeatherAPI.com"
-          ]
+          ],
+          "dissenting": []
         },
         "gust": {
-          "value": 7.050000000000001,
-          "votes": 2,
-          "total": 2,
-          "supporting": [
-            "Open-Meteo",
-            "WeatherAPI.com"
-          ],
-          "dissenting": []
-        },
-        "direction": {
-          "value": "W",
+          "value": 25.9,
           "votes": 1,
           "total": 2,
           "supporting": [
@@ -258,74 +327,6 @@
           "dissenting": [
             "WeatherAPI.com"
           ]
-        }
-      }
-    },
-    {
-      "id": "isfahan",
-      "name": "Isfahan",
-      "lat": 32.6546,
-      "lon": 51.668,
-      "temperatureC": 5.1,
-      "humidity": 90,
-      "weatherCondition": "clear",
-      "windKmh": 2.9,
-      "windGustKmh": 6.8,
-      "windDirection": "W",
-      "observedAt": "2026-12-07T05:00",
-      "agreement": {
-        "temperature": {
-          "value": 5.1,
-          "votes": 1,
-          "total": 2,
-          "supporting": [
-            "Open-Meteo"
-          ],
-          "dissenting": [
-            "WeatherAPI.com"
-          ]
-        },
-        "humidity": {
-          "value": 90,
-          "votes": 1,
-          "total": 2,
-          "supporting": [
-            "Open-Meteo"
-          ],
-          "dissenting": [
-            "WeatherAPI.com"
-          ]
-        },
-        "condition": {
-          "value": "clear",
-          "votes": 2,
-          "total": 2,
-          "supporting": [
-            "Open-Meteo",
-            "WeatherAPI.com"
-          ],
-          "dissenting": []
-        },
-        "wind": {
-          "value": 2.9,
-          "votes": 1,
-          "total": 2,
-          "supporting": [
-            "Open-Meteo"
-          ],
-          "dissenting": [
-            "WeatherAPI.com"
-          ]
-        },
-        "gust": {
-          "value": 6.85,
-          "votes": 2,
-          "total": 2,
-          "supporting": [
-            "Open-Meteo",
-            "WeatherAPI.com"
-          ],
-          "dissenting": []
         },
         "direction": {
           "value": "W",
@@ -344,35 +345,33 @@
       "name": "Shiraz",
       "lat": 29.5918,
       "lon": 52.5837,
-      "temperatureC": 10.8,
-      "humidity": 83,
+      "temperatureC": 17.6,
+      "humidity": 39,
       "weatherCondition": "cloud",
-      "windKmh": 2.2,
-      "windGustKmh": 4.3,
-      "windDirection": "N",
-      "observedAt": "2026-12-07T05:00",
+      "windKmh": 10.5,
+      "windGustKmh": 20.2,
+      "windDirection": "SW",
+      "observedAt": "2026-12-07T14:00",
       "agreement": {
         "temperature": {
-          "value": 10.8,
-          "votes": 1,
+          "value": 17.55,
+          "votes": 2,
           "total": 2,
           "supporting": [
-            "Open-Meteo"
-          ],
-          "dissenting": [
+            "Open-Meteo",
             "WeatherAPI.com"
-          ]
+          ],
+          "dissenting": []
         },
         "humidity": {
-          "value": 83,
-          "votes": 1,
+          "value": 38.5,
+          "votes": 2,
           "total": 2,
           "supporting": [
-            "Open-Meteo"
-          ],
-          "dissenting": [
+            "Open-Meteo",
             "WeatherAPI.com"
-          ]
+          ],
+          "dissenting": []
         },
         "condition": {
           "value": "cloud",
@@ -386,7 +385,7 @@
           ]
         },
         "wind": {
-          "value": 2.2,
+          "value": 10.5,
           "votes": 1,
           "total": 2,
           "supporting": [
@@ -397,7 +396,7 @@
           ]
         },
         "gust": {
-          "value": 4.3,
+          "value": 20.2,
           "votes": 1,
           "total": 2,
           "supporting": [
@@ -408,15 +407,14 @@
           ]
         },
         "direction": {
-          "value": "N",
-          "votes": 1,
+          "value": "SW",
+          "votes": 2,
           "total": 2,
           "supporting": [
-            "Open-Meteo"
-          ],
-          "dissenting": [
+            "Open-Meteo",
             "WeatherAPI.com"
-          ]
+          ],
+          "dissenting": []
         }
       }
     },
@@ -425,16 +423,16 @@
       "name": "Bandar Abbas",
       "lat": 27.1832,
       "lon": 56.2666,
-      "temperatureC": 19.5,
-      "humidity": 89,
+      "temperatureC": 27.5,
+      "humidity": 49,
       "weatherCondition": "cloud",
-      "windKmh": 5.7,
-      "windGustKmh": 9,
-      "windDirection": "NE",
-      "observedAt": "2026-12-07T05:00",
+      "windKmh": 12.1,
+      "windGustKmh": 20.9,
+      "windDirection": "SW",
+      "observedAt": "2026-12-07T14:00",
       "agreement": {
         "temperature": {
-          "value": 19.5,
+          "value": 27.5,
           "votes": 1,
           "total": 2,
           "supporting": [
@@ -445,7 +443,7 @@
           ]
         },
         "humidity": {
-          "value": 89,
+          "value": 49,
           "votes": 1,
           "total": 2,
           "supporting": [
@@ -457,26 +455,28 @@
         },
         "condition": {
           "value": "cloud",
-          "votes": 2,
+          "votes": 1,
           "total": 2,
           "supporting": [
-            "Open-Meteo",
-            "WeatherAPI.com"
+            "Open-Meteo"
           ],
-          "dissenting": []
+          "dissenting": [
+            "WeatherAPI.com"
+          ]
         },
         "wind": {
-          "value": 5.699999999999999,
-          "votes": 2,
+          "value": 12.1,
+          "votes": 1,
           "total": 2,
           "supporting": [
-            "Open-Meteo",
-            "WeatherAPI.com"
+            "Open-Meteo"
           ],
-          "dissenting": []
+          "dissenting": [
+            "WeatherAPI.com"
+          ]
         },
         "gust": {
-          "value": 9,
+          "value": 20.9,
           "votes": 1,
           "total": 2,
           "supporting": [
@@ -487,7 +487,7 @@
           ]
         },
         "direction": {
-          "value": "NE",
+          "value": "SW",
           "votes": 2,
           "total": 2,
           "supporting": [
